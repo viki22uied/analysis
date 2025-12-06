@@ -1,0 +1,35 @@
+================================================================================
+IMPORTANT: Place Your Thermal Imaging Images Here
+================================================================================
+
+Please add the following image files to this directory:
+
+1. image1.png - Full Body Thermal Imaging
+   - Full-body thermal scan showing temperature variations
+   - Demonstrates various medical applications
+
+2. image2.png - Diabetic Foot Thermal Comparison
+   - Two feet showing temperature asymmetry
+   - Left foot cooler, right foot warmer
+
+3. image3.png - Facial Thermal Imaging Comparison
+   - Side-by-side facial thermal scans with FLIR camera
+   - Shows temperature measurements at specific points
+
+4. image4.png - Multi-Person Thermal Screening
+   - Three individuals with temperature scale
+   - Demonstrates mass screening capabilities
+
+================================================================================
+Image Specifications:
+- Format: PNG (recommended) or JPG
+- Resolution: High resolution suitable for publication (minimum 300 DPI)
+- Naming: Use exact filenames (image1.png, image2.png, image3.png, image4.png)
+
+================================================================================
+For detailed descriptions of each image, see:
+- README.md - Overview of all images
+- IMAGE_DESCRIPTIONS.md - Detailed descriptions and LaTeX figure code
+
+================================================================================
+

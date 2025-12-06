@@ -1,0 +1,9 @@
+# This directory contains thermal imaging figures for the research paper
+# 
+# Required images:
+# - image1.png (Full Body Thermal Imaging)
+# - image2.png (Diabetic Foot Thermal Comparison)
+# - image3.png (Facial Thermal Imaging Comparison)
+# - image4.png (Multi-Person Thermal Screening)
+#
+# See README.md and IMAGE_DESCRIPTIONS.md for details
