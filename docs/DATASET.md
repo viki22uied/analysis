@@ -75,5 +75,5 @@ All data and code are provided under MIT License for:
 
 ## Contact
 
-For data-related questions: [your.email@presidencyuniversity.in]
+For data-related questions: [GitHub Issues](https://github.com/viki22uied/analysis/issues)
 

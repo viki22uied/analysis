@@ -6,12 +6,11 @@ with open("README.md", "r", encoding="utf-8") as fh:
 setup(
     name="thermal-imaging-disease-detection",
     version="1.0.0",
-    author="[Your Name]",
-    author_email="your.email@presidencyuniversity.in",
+    author="Vignesh Kumar U",
     description="Thermal imaging analysis tools for disease detection",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/thermal-imaging-disease-detection",
+    url="https://github.com/viki22uied/analysis",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 4 - Beta",
@@ -37,9 +36,9 @@ setup(
     ],
     keywords="thermal imaging, medical imaging, disease detection, thermography, infrared, health monitoring",
     project_urls={
-        "Bug Reports": "https://github.com/yourusername/thermal-imaging-disease-detection/issues",
-        "Source": "https://github.com/yourusername/thermal-imaging-disease-detection",
-        "Documentation": "https://github.com/yourusername/thermal-imaging-disease-detection#readme",
+        "Bug Reports": "https://github.com/viki22uied/analysis/issues",
+        "Source": "https://github.com/viki22uied/analysis",
+        "Documentation": "https://github.com/viki22uied/analysis#readme",
     },
 )
 

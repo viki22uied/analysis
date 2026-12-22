@@ -8,7 +8,7 @@ Thank you for your interest in contributing to this research project!
 
 If you find a bug:
 
-1. Check if it's already reported in [Issues](https://github.com/yourusername/thermal-imaging-disease-detection/issues)
+1. Check if it's already reported in [Issues](https://github.com/viki22uied/analysis/issues)
 
 2. If not, create a new issue with:
 
@@ -90,7 +90,7 @@ For feature requests:
 
 ## Questions?
 
-Contact: [your.email@presidencyuniversity.in]
+Contact: [GitHub Issues](https://github.com/viki22uied/analysis/issues)
 
 Thank you for contributing! 🙏
 

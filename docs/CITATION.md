@@ -9,22 +9,22 @@ If you use this research, code, or data in your work, please cite:
 ```bibtex
 @article{thermal_imaging_disease_detection_2025,
   title={Thermal Imaging for Disease Detection: Mapping Body Temperature Variations},
-  author={[Your Name]},
+  author={Vignesh Kumar U},
   journal={The Visual Computer},
   year={2025},
   publisher={Springer},
   note={Submitted},
-  url={https://github.com/yourusername/thermal-imaging-disease-detection}
+  url={https://github.com/viki22uied/analysis}
 }
 ```
 
 ### APA Format
 
-[Your Name]. (2025). Thermal Imaging for Disease Detection: Mapping Body Temperature Variations. *The Visual Computer*. Submitted. https://github.com/yourusername/thermal-imaging-disease-detection
+Vignesh Kumar U. (2025). Thermal Imaging for Disease Detection: Mapping Body Temperature Variations. *The Visual Computer*. Submitted. https://github.com/viki22uied/analysis
 
 ### IEEE Format
 
-[Your Name], "Thermal Imaging for Disease Detection: Mapping Body Temperature Variations," *The Visual Computer*, submitted, 2025. [Online]. Available: https://github.com/yourusername/thermal-imaging-disease-detection
+Vignesh Kumar U, "Thermal Imaging for Disease Detection: Mapping Body Temperature Variations," *The Visual Computer*, submitted, 2025. [Online]. Available: https://github.com/viki22uied/analysis
 
 ## Related Citations
 
@@ -42,10 +42,10 @@ If you use the provided code:
 
 ```bibtex
 @software{thermal_imaging_code_2025,
-  author={[Your Name]},
+  author={Vignesh Kumar U},
   title={Thermal Image Analysis Toolkit},
   year={2025},
-  url={https://github.com/yourusername/thermal-imaging-disease-detection},
+  url={https://github.com/viki22uied/analysis},
   version={1.0}
 }
 ```
@@ -56,5 +56,5 @@ DOI will be assigned upon acceptance of the paper.
 
 ## Contact
 
-For citation questions: [your.email@presidencyuniversity.in]
+For citation questions: [GitHub Issues](https://github.com/viki22uied/analysis/issues)
 

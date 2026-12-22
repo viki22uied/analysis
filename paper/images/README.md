@@ -79,7 +79,7 @@ When using these images in presentations or publications, please cite:
 
 ```
 Thermal Imaging for Disease Detection: Mapping Body Temperature Variations
-[Your Name], The Visual Computer, 2025 (Submitted)
+Vignesh Kumar U, The Visual Computer, 2025 (Submitted)
 ```
 
 ## Notes

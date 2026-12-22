@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-[![Paper](https://img.shields.io/badge/Paper-Submitted-orange)](https://github.com/yourusername/thermal-imaging-disease-detection)
+[![Paper](https://img.shields.io/badge/Paper-Submitted-orange)](https://github.com/viki22uied/analysis)
 
 ## 📄 About This Research
 
@@ -87,8 +87,8 @@ pip install numpy pandas matplotlib opencv-python scipy scikit-learn
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/thermal-imaging-disease-detection.git
-cd thermal-imaging-disease-detection
+git clone https://github.com/viki22uied/analysis.git
+cd analysis
 
 # Install dependencies
 pip install -r requirements.txt
@@ -109,7 +109,7 @@ image = analyzer.load_image('path/to/thermal_image.png')
 results = analyzer.analyze_temperature(image)
 
 # Visualize results
-analyzer.visualize_heatmap(results)
+analyzer.visualize_heatmap(results['temperature_map'])
 ```
 
 ## 📖 Temperature Reference Ranges
@@ -205,7 +205,7 @@ If you use this work in your research, please cite:
 ```bibtex
 @article{thermal_imaging_2025,
   title={Thermal Imaging for Disease Detection: Mapping Body Temperature Variations},
-  author={[Your Name]},
+  author={Vignesh Kumar U},
   journal={The Visual Computer},
   year={2025},
   note={Submitted}
@@ -234,13 +234,12 @@ We welcome contributions! Please see [CONTRIBUTING.md](docs/CONTRIBUTING.md) for
 
 ## 👥 Authors
 
-**[Your Name]**
+**Vignesh Kumar U**
 
 - Institution: Presidency University, Bengaluru, India
 
 - Department: Computer Science and Engineering
 
-- Email: [your.email@presidencyuniversity.in]
 
 ## 🙏 Acknowledgments
 
@@ -268,11 +267,10 @@ We acknowledge:
 
 For questions or collaborations:
 
-- 📧 Email: [your.email@presidencyuniversity.in]
 
-- 🐛 Issues: [GitHub Issues](https://github.com/yourusername/thermal-imaging-disease-detection/issues)
+- 🐛 Issues: [GitHub Issues](https://github.com/viki22uied/analysis/issues)
 
-- 💬 Discussions: [GitHub Discussions](https://github.com/yourusername/thermal-imaging-disease-detection/discussions)
+- 💬 Discussions: [GitHub Discussions](https://github.com/viki22uied/analysis/discussions)
 
 ## 🔗 Links
 
