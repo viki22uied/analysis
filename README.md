@@ -16,7 +16,7 @@ This repository contains the research paper, code, and supplementary materials f
 
 ### Abstract
 
-Human body temperature serves as a vital indicator of health, with variations linked to diverse pathological conditions. This study explores the application of thermal imaging and infrared thermography in visualizing body temperature distributions for non-invasive disease detection. We review temperature ranges associated with fevers, hypothermia, infections, inflammatory diseases, and metabolic disorders. Our findings demonstrate the potential of these technologies in fever screening, breast cancer detection, diabetic foot ulcer risk assessment, and rheumatoid arthritis evaluation, highlighting their value in clinical diagnostics.
+Human body temperature serves as a vital indicator of health, with variations linked to diverse pathological conditions. This study explores the application of thermal imaging and infrared thermography in visualizing body temperature distributions for non-invasive disease detection. We review temperature ranges associated with fevers, hypothermia, infections, inflammatory diseases, and metabolic disorders. Our findings show the potential of these technologies in clinical diagnostics. The areas are fever screening, breast cancer, diabetic foot ulcers, and rheumatoid arthritis.
 
 ## 🎯 Key Contributions
 
