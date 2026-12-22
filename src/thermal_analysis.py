@@ -11,6 +11,12 @@ import matplotlib.pyplot as plt
 from scipy import ndimage
 from typing import Tuple, Dict, Optional
 
+COLORMAPS = {
+    'jet': cv2.COLORMAP_JET,
+    'hot': cv2.COLORMAP_HOT,
+    'rainbow': cv2.COLORMAP_RAINBOW,
+}
+
 class ThermalImageAnalyzer:
     """
     A comprehensive thermal image analysis toolkit for disease detection.
@@ -55,10 +61,22 @@ class ThermalImageAnalyzer:
         Returns:
             Temperature map as 2D array
         """
-        # Convert to grayscale intensity
-        gray = cv2.cvtColor(image, cv2.COLOR_RGB2GRAY)
-        
-        # Normalize to temperature range
+        if colormap not in COLORMAPS:
+            raise ValueError(f"Unknown colormap {colormap!r}, use one of {sorted(COLORMAPS)}")
+
+        # Build the 256 colors of the colormap, from coldest to hottest
+        ramp = np.arange(256, dtype=np.uint8).reshape(-1, 1)
+        palette = cv2.applyColorMap(ramp, COLORMAPS[colormap])[:, 0, ::-1].astype(np.float32)
+
+        # Match each distinct color in the image to the nearest color in the colormap
+        colors, inverse = np.unique(image.reshape(-1, 3), axis=0, return_inverse=True)
+        levels = np.empty(len(colors), dtype=np.float32)
+        for start in range(0, len(colors), 4096):
+            part = colors[start:start + 4096].astype(np.float32)
+            distance = ((part[:, None, :] - palette[None, :, :]) ** 2).sum(axis=2)
+            levels[start:start + 4096] = distance.argmin(axis=1)
+
+        gray = levels[inverse.reshape(-1)].reshape(image.shape[:2])
         temp_map = (gray / 255.0) * (self.temp_max - self.temp_min) + self.temp_min
         
         return temp_map
@@ -152,7 +170,7 @@ class ThermalImageAnalyzer:
         
         # Detect hot spots
         results['hot_spots'] = self.detect_hot_spots(temp_map)
-        results['num_hot_spots'] = np.sum(results['hot_spots'] > 0)
+        results['num_hot_spots'] = int(ndimage.label(results['hot_spots'])[1])
         
         return results
     
@@ -268,9 +286,11 @@ if __name__ == "__main__":
     print("\n📊 Example Analysis:")
     print("-" * 80)
     
-    # Simulate a thermal image with fever
-    simulated_image = np.random.rand(480, 640, 3) * 255
-    simulated_image = simulated_image.astype(np.uint8)
+    # Simulate a thermal image: skin at 34°C with one warm area at 38.5°C
+    temps = np.full((480, 640), 34.0)
+    temps[200:280, 280:360] = 38.5
+    levels = ((temps - 20.0) / 22.0 * 255).astype(np.uint8)
+    simulated_image = cv2.cvtColor(cv2.applyColorMap(levels, cv2.COLORMAP_JET), cv2.COLOR_BGR2RGB)
     
     # Analyze
     results = analyzer.analyze_temperature(simulated_image)
